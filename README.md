@@ -42,6 +42,7 @@ flowchart LR
 | `hand_landmarker.task` | MediaPipe Hand Landmarker model weights | — |
 | `requirements.txt` | Python package dependencies | — |
 | `docs/COMMANDS.md` | Full CLI command reference (setup, run, git, troubleshooting) | [docs/COMMANDS.md](docs/COMMANDS.md) |
+| `docs/Hand_Gesture_Controlled_Drone_Guide.pdf` | Illustrated 4-page technical guide (hardware, software & flowcharts) | [Download PDF](docs/Hand_Gesture_Controlled_Drone_Guide.pdf) |
 
 ---
 
